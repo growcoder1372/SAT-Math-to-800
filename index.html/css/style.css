@@ -1,0 +1,103 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #44b4f4;
+  color: #e0f7ff;
+  line-height: 1.6;
+}
+
+.container {
+  text-align: center;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+header {
+  background: linear-gradient(135deg, #38befd, #73fe33);
+  padding: 2rem 0;
+  text-align: center;
+}
+
+h1 {
+  font-size: 3.5rem;
+  color: #e0f7ff;
+  margin-bottom: 0.5rem;
+}
+
+.hero {
+  text-align: center;
+  padding: 6rem 0 4rem;
+}
+
+.hero h2 {
+  font-size: 2.8rem;
+  margin-bottom: 1rem;
+}
+
+.buttons {
+  margin: 2rem 0;
+}
+
+.btn {
+  display: inline-block;
+  padding: 1rem 2rem;
+  margin: 0.5rem;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: all 0.3s;
+}
+
+.primary {
+  box-shadow: 0 4px 15px rgba(124, 58, 237, 0.4);
+  background: #6621cc;
+  border: 2px transparent;
+  color: white;
+}
+
+.primary:hover {
+  box-shadow: 0 8px 25px rgba(58, 162, 237, 0.6);
+  background: #502ff2;
+  transform: translateY(-3px);
+}
+
+.secondary {
+  box-shadow: 0 8px 25px rgba(58, 162, 237, 0.6);
+  background: #6621cc;
+  border: 2px transparent;
+  color: #e6ffe0;
+}
+
+.secondary:hover {
+  box-shadow: 0 8px 25px rgba(58, 162, 237, 0.6);
+  background: #502ff2;
+  transform: translateY(-3px);
+}
+
+.video-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+iframe {
+  width: 100%;
+  height: 568px;
+  border: none;
+  border-radius: 12px;
+}
+
+footer {
+  text-align: center;
+  padding: 3rem 0;
+  background: #2f91f3;
+  margin-top: 5rem;
+  color: #f4f4fa;
+}
